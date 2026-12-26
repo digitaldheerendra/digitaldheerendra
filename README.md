@@ -64,6 +64,33 @@ engineer:
 | **[IDBA](https://github.com/digitaldheerendra/IDBA)** | Early starter setup, with no application built on it yet. | React |
 | **[digitaldheerendra](https://github.com/digitaldheerendra/digitaldheerendra)** | The source of this profile page, with a contribution animation updated by GitHub Actions. | Markdown, SVG, GitHub Actions |
 
+#### Private repositories
+
+| Project | About | Language |
+|---|---|---|
+| **sovastro-v2** | Astrology consultation platform | PHP |
+| **Sovastro-Mobile-Apps** | Mobile apps for astrologers and customers | TypeScript |
+| **lms-platform** | Learning management system | TypeScript |
+| **RC-Sports-Ecommerce** | Full e-commerce system | JavaScript |
+| **scholarart-store** | Headless online store on WooCommerce with a Next.js storefront | PHP, TypeScript |
+| **mendwell-store** | Online store | TypeScript |
+| **store-management** | Store management software | JavaScript |
+| **shipping-portal** | Shipping portal | TypeScript |
+| **costing-software** | Costing software | PHP |
+| **labour-costing** | Labour costing software | JavaScript |
+| **pragati-pms** | Management system for Pragati | JavaScript |
+| **pragati-systems-website** | Company website | TypeScript |
+| **pragati-meetup** | Event meet-up page | PHP |
+| **Adityabuildcone** | Business website | TypeScript |
+| **Alfatech-equipments** | Business website for an equipment company | JavaScript |
+| **skintimacy** | Application for a dermatology business | TypeScript |
+| **skintimacy-Website** | Dermatology website | TypeScript |
+| **Themes-website** | Themes website | JavaScript |
+| **Chetan-Jeenwal-portfolio** | Portfolio website | TypeScript |
+| **dheerendra-website** | My own website | TypeScript |
+
+<sub>Source code for these is private.</sub>
+
 ---
 
 ### `$ ls ~/stack`
