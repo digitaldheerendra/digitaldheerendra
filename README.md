@@ -28,13 +28,27 @@ engineer:
   ai:
     chatbots: website, WhatsApp & in-app assistants trained on your own data
     automation: lead handling, support triage, document & data extraction, reporting
-    integration: OpenAI, Claude & Gemini APIs inside Laravel, React, mobile & WordPress
+    integration: OpenAI & Gemini APIs inside Laravel, React, mobile & WordPress
   also_strong_in:
     - real-time systems (chat, voice/video calls, presence)
     - payment & wallet flows built to be safe against double-charging
     - performance-first websites (SSR, prerendering, Core Web Vitals)
   open_to: freelance, contract & long-term product work
 ```
+
+---
+
+### `$ ls ~/shipped`
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Astrology consultation platform** | Paid chat, audio & video consultations with live wallet deduction, incoming-call UI and admin panel | Laravel · React · React Native · Agora · FCM |
+| **Exam portal** | Online exams, question banks, results and admin management | PHP |
+| **LPG agency system** | Management software for an LPG distribution agency | TypeScript |
+| **Service-business websites** | SEO-first, prerendered React sites that score high on Core Web Vitals | React · Vite · SSR |
+| **WordPress builds** | Custom themes, plugins and business websites for clients | WordPress · PHP |
+
+<sub>Most client work lives in private repositories. Happy to walk through the code and architecture on a call.</sub>
 
 ---
 
@@ -75,7 +89,7 @@ LLM features inside **existing** products: smart search, summaries, content gene
 flowchart LR
     U["👤 Customer<br/>Website · WhatsApp · App"] --> API["⚙️ Laravel API<br/>auth · rate limits · logs"]
     API --> R["🔎 Retrieval<br/>vector search on business data"]
-    R --> LLM["🧠 LLM<br/>OpenAI · Claude · Gemini"]
+    R --> LLM["🧠 LLM<br/>OpenAI · Gemini"]
     LLM --> T{"Needs an action?"}
     T -- "yes" --> A["🛠️ Tools<br/>book · CRM · order status"]
     T -- "no" --> U
@@ -84,37 +98,6 @@ flowchart LR
 ```
 
 What separates a demo from a real product: grounding answers in real data so the bot doesn't make things up, guardrails, cost and token limits, conversation logs, and a clean handoff to a human.
-
----
-
-### `$ tree ~/architecture` — how I ship a real-time app
-
-```mermaid
-flowchart LR
-    U["📱 React Native app<br/>🌐 React web app"] -- "REST / JSON" --> API["⚙️ Laravel API"]
-    API --> DB[("🗄️ Database")]
-    API --> W["💰 Wallet<br/>per-minute billing"]
-    U <-- "voice · video · chat" --> RTC["📡 Agora RTC / RTM"]
-    API -- "token + session" --> RTC
-    API -- "FCM high-priority push" --> N["🔔 Incoming-call screen<br/>works on lock screen & killed app"]
-    N --> U
-```
-
-Most of the hard work is in the edge cases: dropped networks mid-call, wallet balance running out during a session, duplicate webhooks, Android background limits, and notifications that must ring even when the app is closed.
-
----
-
-### `$ ls ~/shipped`
-
-| Project | What it is | Stack |
-|---|---|---|
-| **Astrology consultation platform** | Paid chat, audio & video consultations with live wallet deduction, incoming-call UI and admin panel | Laravel · React · React Native · Agora · FCM |
-| **Exam portal** | Online exams, question banks, results and admin management | PHP |
-| **LPG agency system** | Management software for an LPG distribution agency | TypeScript |
-| **Service-business websites** | SEO-first, prerendered React sites that score high on Core Web Vitals | React · Vite · SSR |
-| **WordPress builds** | Custom themes, plugins and business websites for clients | WordPress · PHP |
-
-<sub>Most client work lives in private repositories. Happy to walk through the code and architecture on a call.</sub>
 
 ---
 
@@ -127,7 +110,6 @@ Most of the hard work is in the edge cases: dropped networks mid-call, wallet ba
 **AI & automation**
 
 <img src="https://img.shields.io/badge/OpenAI_API-0d1117?style=for-the-badge&logoColor=white" alt="OpenAI API"/>
-<img src="https://img.shields.io/badge/Claude_API-0d1117?style=for-the-badge&logo=anthropic&logoColor=d97757" alt="Claude API"/>
 <img src="https://img.shields.io/badge/Gemini-0d1117?style=for-the-badge&logo=googlegemini&logoColor=8e75b2" alt="Gemini"/>
 <img src="https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=langchain&logoColor=3fb950" alt="LangChain"/>
 <img src="https://img.shields.io/badge/n8n-0d1117?style=for-the-badge&logo=n8n&logoColor=ea4b71" alt="n8n"/>
@@ -136,18 +118,6 @@ Most of the hard work is in the edge cases: dropped networks mid-call, wallet ba
 <img src="https://img.shields.io/badge/WhatsApp_API-0d1117?style=for-the-badge&logo=whatsapp&logoColor=25d366" alt="WhatsApp Business API"/>
 
 **Mobile:** React Native (Android & iOS) · **Real-time:** Agora RTC/RTM, Firebase Cloud Messaging · **Web perf:** SSR, static prerendering, image & font optimisation
-
----
-
-### `$ cat principles.txt`
-
-```text
-1. Production is sacred    →  every change is reversible and nothing ships untested
-2. Find the root cause     →  reproduce first, then fix the cause instead of the symptom
-3. Measure, don't guess    →  Lighthouse, logs and profiler before any "optimisation"
-4. AI with guardrails      →  grounded in real data, logged, cost-capped, with a human fallback
-5. Own the outcome         →  I stay on it until it works on the user's phone, not just on my machine
-```
 
 ---
 
