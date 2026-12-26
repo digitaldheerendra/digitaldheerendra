@@ -38,58 +38,26 @@ engineer:
 
 ---
 
-### `$ ls ~/shipped`
+### `$ ls ~/portfolio` — what I can build for you
 
-| Project | What it is | Stack |
+| What you need | What I build | Built with |
 |---|---|---|
-| **[FAQ support chatbot](https://faq-chatbot-demo-pi.vercel.app)** (demo) | Answers from a business's own notes and shows which one, with [public source](https://github.com/digitaldheerendra/faq-chatbot-demo) | Next.js · TypeScript |
-| **[Headless WooCommerce storefront](https://headless-woo-storefront.vercel.app)** (demo) | Product pages and server-side cart, with [public source](https://github.com/digitaldheerendra/headless-woo-storefront) | Next.js · TypeScript · WooCommerce |
-| **Astrology consultation platform** | Paid chat, audio & video consultations with live wallet deduction, incoming-call UI and admin panel | Laravel · React · React Native · Agora · FCM |
-| **Exam portal** | Online exams, question banks, results and admin management | PHP |
-| **LPG agency system** | Management software for an LPG distribution agency | TypeScript |
-| **Service-business websites** | SEO-first, prerendered React sites that score high on Core Web Vitals | React · Vite · SSR |
-| **WordPress builds** | Custom themes, plugins and business websites for clients | WordPress · PHP |
+| 📱 **Mobile apps** | Two-sided apps for customers and service providers, with chat, voice and video calls, wallet, incoming-call screen and push notifications | React Native, Expo, Firebase, Agora |
+| 🎓 **Learning platforms** | Live classes, recorded courses, tests and parent reports on web and mobile, designed to work on slow connections | Next.js, NestJS, PostgreSQL, React Native |
+| 🛒 **Online stores** | Full e-commerce with admin panel and online payments, or a fast headless storefront on top of WooCommerce | Laravel, React, Next.js, WooCommerce, Razorpay |
+| 🏭 **Business software** | Design-to-costing-to-quotation, labour costing, store management and project management, with PDF and Excel output | Laravel, React, Inertia, MySQL |
+| 🚚 **Operations portals** | Orders from several sales channels in one place, with one-click shipment booking | Laravel, React, TypeScript |
+| 🤝 **Client management** | Lead, proposal, payment, project and delivery in one system with an admin panel | Laravel, Filament, Next.js |
+| 🌐 **Business websites** | Company, healthcare, equipment and portfolio sites with smooth animation and enquiry forms | Next.js, React, TypeScript, GSAP, Three.js |
 
-<sub>Most client work lives in private repositories. Happy to walk through the code and architecture on a call.</sub>
+#### Try a live demo
 
----
-
-### `$ ls ~/repos`
-
-| Repository | About | Built with |
+| Demo | What to try | Code |
 |---|---|---|
-| **[faq-chatbot-demo](https://github.com/digitaldheerendra/faq-chatbot-demo)** · [live](https://faq-chatbot-demo-pi.vercel.app) | Support chatbot for a sample cycle repair shop. It answers from the shop's FAQs, highlights the entry it used, and hands over to a person when it has no answer. Can use any OpenAI-compatible model. | Next.js, React, TypeScript |
-| **[headless-woo-storefront](https://github.com/digitaldheerendra/headless-woo-storefront)** · [live](https://headless-woo-storefront.vercel.app) | Storefront with category filter, product pages and a cart that runs on the server. Uses the WooCommerce Store API, or a built-in sample catalogue. | Next.js, React, TypeScript |
-| **[Food-Website](https://github.com/digitaldheerendra/Food-Website)** | Early practice project: a food menu with category filtering. | React |
-| **[IDBA](https://github.com/digitaldheerendra/IDBA)** | Early starter setup, with no application built on it yet. | React |
-| **[digitaldheerendra](https://github.com/digitaldheerendra/digitaldheerendra)** | The source of this profile page, with a contribution animation updated by GitHub Actions. | Markdown, SVG, GitHub Actions |
+| 💬 **[Support chatbot](https://faq-chatbot-demo-pi.vercel.app)** | Ask a question and see which note the answer came from | [Source](https://github.com/digitaldheerendra/faq-chatbot-demo) |
+| 🛍️ **[Headless storefront](https://headless-woo-storefront.vercel.app)** | Filter products and add one to the cart | [Source](https://github.com/digitaldheerendra/headless-woo-storefront) |
 
-#### Private repositories
-
-| Project | About | Language |
-|---|---|---|
-| **sovastro-v2** | Astrology consultation platform | PHP |
-| **Sovastro-Mobile-Apps** | Mobile apps for astrologers and customers | TypeScript |
-| **lms-platform** | Learning management system | TypeScript |
-| **RC-Sports-Ecommerce** | Full e-commerce system | JavaScript |
-| **scholarart-store** | Headless online store on WooCommerce with a Next.js storefront | PHP, TypeScript |
-| **mendwell-store** | Online store | TypeScript |
-| **store-management** | Store management software | JavaScript |
-| **shipping-portal** | Shipping portal | TypeScript |
-| **costing-software** | Costing software | PHP |
-| **labour-costing** | Labour costing software | JavaScript |
-| **pragati-pms** | Management system for Pragati | JavaScript |
-| **pragati-systems-website** | Company website | TypeScript |
-| **pragati-meetup** | Event meet-up page | PHP |
-| **Adityabuildcone** | Business website | TypeScript |
-| **Alfatech-equipments** | Business website for an equipment company | JavaScript |
-| **skintimacy** | Application for a dermatology business | TypeScript |
-| **skintimacy-Website** | Dermatology website | TypeScript |
-| **Themes-website** | Themes website | JavaScript |
-| **Chetan-Jeenwal-portfolio** | Portfolio website | TypeScript |
-| **dheerendra-website** | My own website | TypeScript |
-
-<sub>Source code for these is private.</sub>
+<sub>Client work is in private repositories. I can walk you through the architecture on a call.</sub>
 
 ---
 
