@@ -45,6 +45,7 @@ engineer:
 | 📱 **Mobile apps** | Two-sided apps for customers and service providers, with chat, voice and video calls, wallet, incoming-call screen and push notifications | React Native, Expo, Firebase, Agora |
 | 🎓 **Learning platforms** | Live classes, recorded courses, tests and parent reports on web and mobile, designed to work on slow connections | Next.js, NestJS, PostgreSQL, React Native |
 | 🛒 **Online stores** | Full e-commerce with admin panel and online payments, or a fast headless storefront on top of WooCommerce | Laravel, React, Next.js, WooCommerce, Razorpay |
+| 🔌 **WordPress plugins** | Custom plugins that replace several third-party ones: PIN code delivery check, shipment tracking, PDF invoices, spam protection, security and Google Sheet sync, all managed from wp-admin | WordPress, WooCommerce, PHP |
 | 🏭 **Business software** | Design-to-costing-to-quotation, labour costing, store management and project management, with PDF and Excel output | Laravel, React, Inertia, MySQL |
 | 🚚 **Operations portals** | Orders from several sales channels in one place, with one-click shipment booking | Laravel, React, TypeScript |
 | 🤝 **Client management** | Lead, proposal, payment, project and delivery in one system with an admin panel | Laravel, Filament, Next.js |
