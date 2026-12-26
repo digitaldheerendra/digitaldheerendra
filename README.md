@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://digitaldheerendra.in/"><img src="https://img.shields.io/badge/Portfolio-digitaldheerendra.in-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="Portfolio"/></a>
+<a href="https://dheerendradigital.com/"><img src="https://img.shields.io/badge/Portfolio-dheerendradigital.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/digtaldheerendra"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/dheerendradigital"><img src="https://img.shields.io/badge/Instagram-dheerendradigital-0d1117?style=for-the-badge&logo=instagram&logoColor=bc8cff" alt="Instagram"/></a>
 <img src="https://img.shields.io/badge/Based_in-Noida,_India-0d1117?style=for-the-badge&logo=googlemaps&logoColor=3fb950" alt="Noida, India"/>
@@ -144,6 +144,6 @@ What separates a demo from a real product: grounding answers in real data so the
 
 **Need an AI chatbot, an automation, or a product that has to be fast and reliable?** Let's talk.
 
-<a href="https://digitaldheerendra.in/"><img src="https://img.shields.io/badge/Start_a_project-→-3fb950?style=for-the-badge" alt="Start a project"/></a>
+<a href="https://dheerendradigital.com/"><img src="https://img.shields.io/badge/Start_a_project-→-3fb950?style=for-the-badge" alt="Start a project"/></a>
 
 </div>
