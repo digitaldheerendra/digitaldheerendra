@@ -23,7 +23,6 @@
   <!-- Laravel -->
   <g class="fade d1">
     <rect class="card" x="1" y="1" width="205" height="200" rx="14"/>
-    <rect x="1" y="1" width="205" height="4" rx="2" fill="#ff2d20"/>
     <text x="20" y="34" class="k">BACKEND</text>
     <text x="20" y="60" class="h">Laravel</text>
     <text x="20" y="92" class="l">REST APIs &amp; admin panels</text>
@@ -35,7 +34,6 @@
   <!-- React -->
   <g class="fade d2">
     <rect class="card" x="218" y="1" width="205" height="200" rx="14"/>
-    <rect x="218" y="1" width="205" height="4" rx="2" fill="#61dafb"/>
     <text x="237" y="34" class="k">WEB</text>
     <text x="237" y="60" class="h">React</text>
     <text x="237" y="92" class="l">Dashboards &amp; web apps</text>
@@ -47,7 +45,6 @@
   <!-- React Native -->
   <g class="fade d3">
     <rect class="card" x="435" y="1" width="205" height="200" rx="14"/>
-    <rect x="435" y="1" width="205" height="4" rx="2" fill="#bc8cff"/>
     <text x="454" y="34" class="k">MOBILE</text>
     <text x="454" y="60" class="h">React Native</text>
     <text x="454" y="92" class="l">Android + iOS apps</text>
@@ -59,7 +56,6 @@
   <!-- WordPress -->
   <g class="fade d4">
     <rect class="card" x="652" y="1" width="207" height="200" rx="14"/>
-    <rect x="652" y="1" width="207" height="4" rx="2" fill="#3858e9"/>
     <text x="671" y="34" class="k">CMS &amp; COMMERCE</text>
     <text x="671" y="60" class="h">WordPress</text>
     <text x="671" y="92" class="l">Custom themes &amp; plugins</text>
