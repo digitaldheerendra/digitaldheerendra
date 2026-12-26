@@ -56,7 +56,7 @@ engineer:
 
 ### `$ ls ~/stack`
 
-<img src="./assets/stack.svg" alt="Laravel: APIs, queues, payments, LLM and RAG backends. React: web apps, SSR sites, streaming AI chat UIs. React Native: Android and iOS apps, Agora calls, FCM, in-app AI assistants. WordPress: custom themes and plugins, WooCommerce, AI chat and content plugins. AI layer across all of them: chatbots, AI automation, LLM integration, RAG on your own data." width="100%"/>
+<img src="./assets/stack-v2.svg" alt="Laravel: APIs, queues, payments, LLM and RAG backends. React: web apps, SSR sites, streaming AI chat UIs. React Native: Android and iOS apps, Agora calls, FCM, in-app AI assistants. WordPress: custom themes and plugins, WooCommerce, AI chat and content plugins. AI layer across all of them: chatbots, AI automation, LLM integration, RAG on your own data." width="100%"/>
 
 ---
 
