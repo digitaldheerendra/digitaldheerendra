@@ -54,8 +54,8 @@ engineer:
 
 | Demo | What to try | Code |
 |---|---|---|
-| 💬 **[Support chatbot](https://faq-chatbot-demo-pi.vercel.app)** | Ask a question and see which note the answer came from | [Source](https://github.com/digitaldheerendra/faq-chatbot-demo) |
-| 🛍️ **[Headless storefront](https://headless-woo-storefront.vercel.app)** | Filter products and add one to the cart | [Source](https://github.com/digitaldheerendra/headless-woo-storefront) |
+| 💬 **[Support chatbot](https://faq-chatbot-demo-pi.vercel.app)** | Ask about prices, timings or pickup. The bot answers only from the shop’s own notes, highlights the note it used, and sends you to a person when it has no answer | [Source](https://github.com/digitaldheerendra/faq-chatbot-demo) |
+| 🛍️ **[Headless storefront](https://headless-woo-storefront.vercel.app)** | Browse the catalogue, filter by category, open a product page and add it to the cart. Built to run on a WooCommerce backend, shown here with sample products | [Source](https://github.com/digitaldheerendra/headless-woo-storefront) |
 
 <sub>Client work is in private repositories. I can walk you through the architecture on a call.</sub>
 
