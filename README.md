@@ -42,6 +42,7 @@ engineer:
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[Headless WooCommerce storefront](https://headless-woo-storefront.vercel.app)** (demo) | Product pages and server-side cart, with [public source](https://github.com/digitaldheerendra/headless-woo-storefront) | Next.js · TypeScript · WooCommerce |
 | **Astrology consultation platform** | Paid chat, audio & video consultations with live wallet deduction, incoming-call UI and admin panel | Laravel · React · React Native · Agora · FCM |
 | **Exam portal** | Online exams, question banks, results and admin management | PHP |
 | **LPG agency system** | Management software for an LPG distribution agency | TypeScript |
