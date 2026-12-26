@@ -54,6 +54,18 @@ engineer:
 
 ---
 
+### `$ ls ~/repos`
+
+| Repository | About | Built with |
+|---|---|---|
+| **[faq-chatbot-demo](https://github.com/digitaldheerendra/faq-chatbot-demo)** · [live](https://faq-chatbot-demo-pi.vercel.app) | Support chatbot for a sample cycle repair shop. It answers from the shop's FAQs, highlights the entry it used, and hands over to a person when it has no answer. Can use any OpenAI-compatible model. | Next.js, React, TypeScript |
+| **[headless-woo-storefront](https://github.com/digitaldheerendra/headless-woo-storefront)** · [live](https://headless-woo-storefront.vercel.app) | Storefront with category filter, product pages and a cart that runs on the server. Uses the WooCommerce Store API, or a built-in sample catalogue. | Next.js, React, TypeScript |
+| **[Food-Website](https://github.com/digitaldheerendra/Food-Website)** | Early practice project: a food menu with category filtering. | React |
+| **[IDBA](https://github.com/digitaldheerendra/IDBA)** | Early starter setup, with no application built on it yet. | React |
+| **[digitaldheerendra](https://github.com/digitaldheerendra/digitaldheerendra)** | The source of this profile page, with a contribution animation updated by GitHub Actions. | Markdown, SVG, GitHub Actions |
+
+---
+
 ### `$ ls ~/stack`
 
 <img src="./assets/stack-v2.svg" alt="Laravel: APIs, queues, payments, LLM and RAG backends. React: web apps, SSR sites, streaming AI chat UIs. React Native: Android and iOS apps, Agora calls, FCM, in-app AI assistants. WordPress: custom themes and plugins, WooCommerce, AI chat and content plugins. AI layer across all of them: chatbots, AI automation, LLM integration, RAG on your own data." width="100%"/>
